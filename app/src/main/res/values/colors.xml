@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <color name="bg">#F4F6FB</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_alt">#F8FAFC</color>
+    <color name="surface_sunken">#EEF2F7</color>
+    <color name="text_primary">#172033</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="border">#E2E8F0</color>
+    <color name="divider">#EEF2F6</color>
+
+    <color name="success">#15803D</color>
+    <color name="success_bg">#DCFCE7</color>
+    <color name="danger">#DC2626</color>
+    <color name="danger_bg">#FEE2E2</color>
+    <color name="danger_dark">#B91C1C</color>
+    <color name="warning">#D97706</color>
+    <color name="warning_bg">#FEF3C7</color>
+
+    <color name="blue_primary">#2563EB</color>
+    <color name="blue_primary_dark">#1D4ED8</color>
+    <color name="blue_container">#DBEAFE</color>
+    <color name="blue_on_container">#1E3A8A</color>
+
+    <color name="green_primary">#059669</color>
+    <color name="green_primary_dark">#047857</color>
+    <color name="green_container">#D1FAE5</color>
+    <color name="green_on_container">#065F46</color>
+
+    <color name="orange_primary">#EA580C</color>
+    <color name="orange_primary_dark">#C2410C</color>
+    <color name="orange_container">#FFEDD5</color>
+    <color name="orange_on_container">#9A3412</color>
+</resources>
